@@ -1,4 +1,33 @@
-data/
-env/
-experiments/logs*
-*.pyc
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and training outputs
+/data/
+/checkpoints/
+/outputs/
+/runs/
+/wandb/
+*.log
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.keras
+*.h5
+*.onnx
